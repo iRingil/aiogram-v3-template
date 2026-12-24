@@ -12,7 +12,7 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-minor", "version-update:semver-patch"]
-  # GitHub Actions: pinned by commit SHA in the workflows, Dependabot moves the SHA and the version comment
+  # GitHub Actions: the workflows use major version tags
   - package-ecosystem: github-actions
     directory: /
     schedule:
