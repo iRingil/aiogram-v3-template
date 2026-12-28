@@ -42,6 +42,9 @@
     <a href="https://github.com/iRingil/aiogram-v3-template/actions/workflows/codeql.yml">
         <img src="https://github.com/iRingil/aiogram-v3-template/actions/workflows/codeql.yml/badge.svg" alt="Code QL">
     </a>
+    <a href="https://github.com/iRingil/aiogram-v3-template/actions/workflows/audit.yml">
+        <img src="https://github.com/iRingil/aiogram-v3-template/actions/workflows/audit.yml/badge.svg" alt="Audit">
+    </a>
     <a href="https://github.com/iRingil/aiogram-v3-template/actions/workflows/lint.yml">
         <img src="https://github.com/iRingil/aiogram-v3-template/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>

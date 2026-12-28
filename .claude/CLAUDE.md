@@ -17,7 +17,8 @@ basedpyright                                           # 0 errors, typeCheckingM
 pip install -r src/requirements.txt -r src/requirements-dev.txt
 ```
 
-CI on push/PR to `master`: pytest and `Lint` (pip-audit, Ruff, basedpyright). Ruff and basedpyright are
+CI on push/PR to `master`, when code or dependencies change: `Pytest` and `Lint` (Ruff, basedpyright); `Audit`
+(pip-audit) runs weekly. Ruff and basedpyright are
 global installs (`%APPDATA%\Python\Scripts`), not in `.venv`; their versions are pinned in
 `.github/workflows/lint.yml` - bump both together.
 
